@@ -10,6 +10,7 @@ use ReflectionException;
 
 class BaseDto
 {
+    public ?array $filter = null;
     public ?string $paginate = null;
     public ?string $page = null;
     public ?string $per_page = null;
@@ -63,7 +64,7 @@ class BaseDto
 
         // Subclasses declare their own constructors, so the shared fields are
         // hydrated here rather than through the constructor.
-        foreach (['paginate', 'page', 'per_page', 'search'] as $field) {
+        foreach (['paginate', 'page', 'per_page', 'search', 'filter'] as $field) {
             if (array_key_exists($field, $data)) {
                 $dto->{$field} = $data[$field];
             }
@@ -78,10 +79,11 @@ class BaseDto
     public function toArray(): array
     {
         return [
-            'paginate' => $this->paginate,
-            'page' => $this->page,
-            'per_page' => $this->per_page,
-            'search' => $this->search,
+                'paginate' => $this->paginate,
+                'page' => $this->page,
+                'per_page' => $this->per_page,
+                'search' => $this->search,
+                'filter' => $this->filter,
         ];
     }
 }
