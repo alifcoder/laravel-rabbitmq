@@ -5,6 +5,7 @@ return [
         'port'                     => env('AMQP_PORT', 5672),
         'username'                 => env('AMQP_USER', 'guest'),
         'password'                 => env('AMQP_PASSWORD', 'guest'),
+        'vhost'                    => env('AMQP_VHOST', '/'),
 
         /*
          * Seconds to wait for a reply before an RPC request() call throws.

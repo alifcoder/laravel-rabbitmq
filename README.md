@@ -24,6 +24,7 @@ php artisan vendor:publish --tag=rabbitmq-config
 | `port` | `RABBITMQ_PORT` | `5672` |
 | `user` | `RABBITMQ_USER` | `guest` |
 | `password` | `RABBITMQ_PASSWORD` | `guest` |
+| `vhost` | `AMQP_VHOST` | `/` |
 | `rpc_timeout` | `RABBITMQ_RPC_TIMEOUT` | `10` (seconds) |
 | `default_queue` | `RABBITMQ_DEFAULT_QUEUE` | `msgs` |
 

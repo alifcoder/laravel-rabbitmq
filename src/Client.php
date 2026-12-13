@@ -49,7 +49,8 @@ class Client
                     config('rabbitmq.host', 'localhost'),
                     (int) config('rabbitmq.port', 5672),
                     config('rabbitmq.username', 'guest'),
-                    config('rabbitmq.password', 'guest')
+                    config('rabbitmq.password', 'guest'),
+                    config('rabbitmq.vhost', '/')
             );
         }
 
